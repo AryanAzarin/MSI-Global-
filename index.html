@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <title>
+      MSI Global - The Leading Brand in High-end Gaming & Professional ...
+    </title>
+  </head>
+  <body>
+    <!-- start header -->
+    <header>
+      <nav
+        class="relative h-auto min-h-[83px] p-4 md:p-[30px] flex flex-wrap items-center justify-between gap-4 md:gap-8"
+      >
+        <button
+          id="menuToggle"
+          class="md:hidden text-2xl text-gray-700 hover:text-black transition order-1"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <h1
+          class="flex items-center order-2 md:order-1 flex-1 md:flex-none justify-center md:justify-start cursor-pointer"
+        >
+          <img class="h-12 md:h-auto" src="assets/images/logo.png" alt="logo" />
+        </h1>
+
+        <ul
+          id="mainMenu"
+          class="hidden md:flex flex-wrap gap-4 md:gap-8 items-center text-[14px] md:text-[18px] text-[#696969] font-bold w-full md:w-auto order-4 md:order-2"
+        >
+          <li>
+            <a
+              class="hover:underline hover:decoration-black hover:underline-offset-32 transition duration-[.5s] hover:text-black hover:decoration-4 transition-all duration-300"
+              href="#"
+              >Products</a
+            >
+          </li>
+          <li>
+            <a
+              class="hover:underline hover:decoration-black hover:underline-offset-32 transition duration-[.5s] hover:text-black hover:decoration-4 transition-all duration-300"
+              href="#"
+              >AIoT Solutions</a
+            >
+          </li>
+          <li>
+            <a
+              class="hover:underline hover:decoration-black hover:underline-offset-32 transition duration-[.5s] hover:text-black hover:decoration-4 transition-all duration-300"
+              href="#"
+              >Business</a
+            >
+          </li>
+          <li>
+            <a
+              class="hover:underline hover:decoration-black hover:underline-offset-32 transition duration-[.5s] hover:text-black hover:decoration-4 transition-all duration-300"
+              href="#"
+              >Community</a
+            >
+          </li>
+          <li>
+            <a
+              class="hover:underline hover:decoration-black hover:underline-offset-32 transition duration-[.5s] hover:text-black hover:decoration-4 transition-all duration-300"
+              href="#"
+              >What's New</a
+            >
+          </li>
+          <li>
+            <a
+              class="hover:underline hover:decoration-black hover:underline-offset-32 transition duration-[.5s] hover:text-black hover:decoration-4 transition-all duration-300"
+              href="./pages/blogs.html"
+              >Blogs</a
+            >
+          </li>
+        </ul>
+
+        <ul class="flex items-center gap-3 order-3 md:order-3">
+          <li>
+            <a href="https://account.msi.com/en/login">
+              <img
+                class="w-6 h-6 md:w-8 md:h-8 cursor-pointer"
+                src="assets/images/user-icon-simple-design-free-vector.jpg"
+                alt="user"
+              />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.msi.com/service/wheretobuy#">
+              <img
+                class="w-5 h-5 md:w-6 md:h-6 cursor-pointer"
+                src="assets/images/images.png"
+                alt=""
+              />
+            </a>
+          </li>
+          <li>
+            <img
+              id="searchTrigger"
+              class="w-10 h-10 md:w-14 md:h-14 cursor-pointer"
+              src="assets/images/search-icon-simple-style-web-searching-background-symbol-search-brand-logo-design-element-search-t-shirt-printing-for-sticker-free-vector.webp"
+              alt=""
+            />
+          </li>
+        </ul>
+      </nav>
+
+      <div
+        id="mobileMenu"
+        class="hidden md:hidden bg-white border-t border-gray-200 shadow-lg"
+      >
+        <ul
+          class="flex flex-col p-4 gap-3 text-[16px] text-[#696969] font-bold"
+        >
+          <li>
+            <a class="block hover:text-black transition" href="#">Products</a>
+          </li>
+          <li>
+            <a class="block hover:text-black transition" href="#"
+              >AIoT Solutions</a
+            >
+          </li>
+          <li>
+            <a class="block hover:text-black transition" href="#">Business</a>
+          </li>
+          <li>
+            <a class="block hover:text-black transition" href="#">Community</a>
+          </li>
+          <li>
+            <a class="block hover:text-black transition" href="#">What's New</a>
+          </li>
+          <li>
+            <a class="block hover:text-black transition" href="#">Support</a>
+          </li>
+        </ul>
+      </div>
+
+      <div
+        id="searchOverlay"
+        class="hidden absolute top-[83px] left-0 w-full bg-white border-b border-gray-200 shadow-md z-50 p-4 md:p-6 flex justify-center"
+      >
+        <div
+          class="relative w-full md:w-[1000px] flex items-center border border-gray-300"
+        >
+          <input
+            type="text"
+            placeholder="Search"
+            class="w-full p-2 outline-none text-base md:text-lg text-gray-700"
+          />
+          <button
+            id="closeSearchBtn"
+            class="pr-4 text-gray-400 hover:text-black"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- start slider -->
+      <div
+        class="relative h-[200px] sm:h-[300px] md:h-[400px] lg:h-[540px] w-full overflow-hidden cursor-pointer"
+      >
+        <img
+          loading="lazy"
+          class="show w-[100%] h-[100%] slide object-cover absolute opacity-0 invisible"
+          src="assets/images/banner_17800468066b882124ac43bb33b9bf8e408d92373a.jpeg"
+          alt=""
+        />
+        <img
+          loading="lazy"
+          src="assets/images/banner_1768460236d2b74bb1b1ce5085cda9357b21f2788f.jpeg"
+          class="w-[100%] h-[100%] slide object-cover absolute opacity-0 invisible"
+          alt=""
+        />
+        <img
+          loading="lazy"
+          class="slide w-[100%] h-[100%] object-cover absolute opacity-0 invisible"
+          src="assets/images/banner_1780307999518ee88ce4cf6a500cf87ec90f0b6c0d.jpeg"
+          alt=""
+        />
+        <img
+          loading="lazy"
+          class="w-[100%] h-[100%] slide object-cover absolute opacity-0 invisible"
+          src="assets/images/banner_1779697518d55f092c2db42cb6815030ef35511b86.jpeg"
+          alt=""
+        />
+        <i
+          class="fas fa-chevron-left text-white bg-black/50 p-2 md:p-3 rounded-full left top-[50%] left-[1.5%] text-xl md:text-3xl absolute cursor-pointer hover:bg-black/70 transition z-10"
+        ></i>
+        <i
+          class="fas fa-chevron-right text-white bg-black/50 p-2 md:p-3 rounded-full right top-[50%] right-[1.5%] text-xl md:text-3xl absolute cursor-pointer hover:bg-black/70 transition z-10"
+        ></i>
+      </div>
+      <!-- end slider -->
+
+      <!-- start msi center section -->
+      <div
+        class="flex flex-wrap gap-4 md:gap-30 text-[14px] md:text-[18px] justify-center items-center h-auto min-h-[80px] bg-[#ececec] p-4"
+      >
+        <h3 class="cursor-pointer hover:underline hover:decoration-black">
+          MSI Center
+        </h3>
+        <h3 class="cursor-pointer hover:underline hover:decoration-black">
+          Afterburner
+        </h3>
+        <h3 class="cursor-pointer hover:underline hover:decoration-black">
+          MSI App Player
+        </h3>
+        <h3 class="cursor-pointer hover:underline hover:decoration-black">
+          MyMSI App
+        </h3>
+      </div>
+      <!-- end msi center section -->
+    </header>
+    <!-- end header -->
+    <!-- start Discover -->
+    <section class="mx-auto px-4 md:px-6 py-8 md:py-12">
+      <h2 class="text-2xl md:text-4xl font-bold text-center mb-8 md:mb-12">
+        Discover the Latest MSI Innovations
+      </h2>
+
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 cursor-pointer"
+      >
+        <a href="https://www.msi.com/Handheld/Claw-8-EX-AI-Plus-CG3EMX"
+          ><div
+            class="bg-white overflow-hidden text-center transition-all duration-500 hover:bg-gray-200"
+          >
+            <div class="overflow-hidden">
+              <img
+                src="assets/images/banner_1781771327154ac5faf66cda1a5dc5b67d070c86f8.jpeg"
+                alt="Claw 8 EX AI+"
+                class="w-full h-auto object-cover overflow-hidden transition-transform duration-500 hover:scale-107"
+              />
+            </div>
+            <div
+              class="p-3 md:p-4 overflow-hidden transition-colors duration-500 hover:bg-gray-107"
+            >
+              <h3 class="text-[16px] md:text-[18px] font-bold text-gray-800">
+                Claw 8 EX AI+ CG3EM; Copilot+ PC
+              </h3>
+              <p class="text-xs md:text-sm text-gray-600 mt-1">GRIP AND GAME</p>
+            </div>
+          </div></a
+        >
+        <a
+          href="https://www.msi.com/Landing/intel-arrow-lake-core-ultra-z890-b860-h810-best-ai-pc-gaming-motherboard"
+          ><div
+            class="bg-white overflow-hidden text-center transition-all duration-500 hover:bg-gray-200"
+          >
+            <div class="overflow-hidden">
+              <img
+                src="assets/images/banner_1730276804076bc32e0f4d1452af38b19e2c11507a.jpeg"
+                alt="Intel Z890 Series Motherboards"
+                class="w-full h-auto object-cover overflow-hidden transition-transform duration-500 hover:scale-107"
+              />
+            </div>
+            <div class="p-3 md:p-4">
+              <h3 class="text-[16px] md:text-[18px] font-bold text-gray-800">
+                Intel Z890 Series Motherboards
+              </h3>
+              <p class="text-xs md:text-sm text-gray-600 mt-1">
+                An Endless Inspiration
+              </p>
+            </div>
+          </div></a
+        >
+        <a
+          href="https://www.msi.com/Graphics-Card/GeForce-RTX-5090-32G-LIGHTNING-Z"
+          ><div
+            class="bg-white overflow-hidden text-center transition-all duration-500 hover:bg-gray-200"
+          >
+            <div class="overflow-hidden">
+              <img
+                src="assets/images/banner_1767665981a8496ea3c324d5dd4703bed08acb31a01.jpeg"
+                alt="GeForce RTX 5090"
+                class="w-full h-auto object-cover overflow-hidden transition-transform duration-500 hover:scale-107"
+              />
+            </div>
+            <div class="p-3 md:p-4">
+              <h3 class="text-[16px] md:text-[18px] font-bold text-gray-800">
+                GeForce RTX™ 5090 32G LIGHTNING
+              </h3>
+              <p class="text-xs md:text-sm text-gray-600 mt-1">
+                BUILT TO BE PERFECT
+              </p>
+            </div>
+          </div></a
+        >
+      </div>
+    </section>
+    <!-- end Discover -->
+
+    <!-- start banner -->
+    <div class="flex justify-center items-center mt-5 mb-5 px-4 cursor-pointer">
+      <a
+        href="https://ipc.msi.com/product_detail/Industrial-Computer-Box-PC/AI-Supercomputer/EdgeXpert-MS-C931"
+        ><img
+          class="w-full md:w-[1450px] h-auto md:h-[300px]"
+          src="assets/images/banner_1776391153ca2632f6cdc380c247b5fe1f9ff4f129 (1).jpeg"
+          alt=""
+      /></a>
+    </div>
+    <!-- end banner -->
+
+    <!-- start Empower  -->
+    <section
+      class="w-full mt-[48px] mx-auto px-4 md:px-6 py-8 md:py-12 bg-[#fafafa]"
+    >
+      <h2 class="text-2xl md:text-4xl font-bold text-center mb-8 md:mb-12">
+        Empower Your Business with AIoT Solutions
+      </h2>
+
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 lg:grid-rows-2"
+      >
+        <div
+          class="group flex flex-col lg:row-span-2 cursor-pointer bg-white overflow-hidden text-center transition-all duration-500 hover:bg-gray-200"
+        >
+          <div class="overflow-hidden mb-4">
+            <img
+              src="assets/images/banner_17156525525fea785d7a2df4f6cd4cd99069b628c1.jpeg"
+              alt="EV Charging"
+              class="w-full h-auto lg:h-141 object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </div>
+          <h3 class="text-[16px] md:text-[18px] font-bold mb-2">
+            EV Charging Solutions
+          </h3>
+          <p class="text-gray-600 text-sm md:text-base">
+            Smart Charging for Business and Home
+          </p>
+        </div>
+
+        <div
+          class="group flex flex-col bg-white overflow-hidden cursor-pointer text-center transition-all duration-500 hover:bg-gray-200"
+        >
+          <div class="overflow-hidden mb-4">
+            <img
+              src="assets/images/banner_1763345247b3e9f1d918e1c40ac6ff1297516e0a7b.jpeg"
+              alt="AIoT Industrial"
+              class="w-full h-48 md:h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </div>
+          <h3 class="text-[16px] md:text-[18px] font-bold mb-2">
+            AIoT & Industrial Solutions
+          </h3>
+          <p class="text-gray-600 text-sm md:text-base">
+            Provide Embedded Boards & Systems with...
+          </p>
+        </div>
+
+        <div
+          class="group flex flex-col bg-white overflow-hidden cursor-pointer text-center transition-all duration-500 hover:bg-gray-200"
+        >
+          <div class="overflow-hidden mb-4">
+            <img
+              src="assets/images/banner_168437360148865004a6396a0648a70abfbe5b8719.jpeg"
+              alt="FUNTORO"
+              class="w-full h-48 md:h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </div>
+          <h3 class="text-[16px] md:text-[18px] font-bold mb-2">
+            FUNTORO Solutions
+          </h3>
+          <p class="text-gray-600 text-sm md:text-base">
+            Global Leader in Vehicle Infotainment &...
+          </p>
+        </div>
+
+        <div
+          class="group flex flex-col bg-white overflow-hidden cursor-pointer text-center transition-all duration-500 hover:bg-gray-200"
+        >
+          <div class="overflow-hidden mb-4">
+            <img
+              src="assets/images/banner_1684217104b7e57c446c942844c0075aead13facda.jpeg"
+              alt="Rugged Tablet"
+              class="w-full h-48 md:h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </div>
+          <h3 class="text-[16px] md:text-[18px] font-bold mb-2">
+            Rugged Tablet
+          </h3>
+          <p class="text-gray-600 text-sm md:text-base">
+            Professional Design & Manufacture Service.
+          </p>
+        </div>
+
+        <div
+          class="group flex flex-col bg-white overflow-hidden cursor-pointer text-center transition-all duration-500 hover:bg-gray-200"
+        >
+          <div class="overflow-hidden mb-4">
+            <img
+              src="assets/images/banner_1684217150e72c6db332610d96009aa312aa91d767.jpeg"
+              alt="Server"
+              class="w-full h-48 md:h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </div>
+          <h3 class="text-[16px] md:text-[18px] font-bold mb-2">
+            Server, Networking & IIoT
+          </h3>
+          <p class="text-gray-600 text-sm md:text-base">
+            Global Forerunner Hardware Provider.
+          </p>
+        </div>
+
+        <div
+          class="group flex flex-col bg-white overflow-hidden cursor-pointer text-center transition-all duration-500 hover:bg-gray-200"
+        >
+          <div class="overflow-hidden mb-4">
+            <img
+              src="assets/images/banner_16843736253c9175014c3ed7e8ff81d10ccad0918b.jpeg"
+              alt="Automotive"
+              class="w-full h-48 md:h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </div>
+          <h3 class="text-[16px] md:text-[18px] font-bold mb-2">
+            Automotive and Commercial
+          </h3>
+          <p class="text-gray-600 text-sm md:text-base">
+            Your Best ODM Partner of AIoT Solution
+          </p>
+        </div>
+
+        <div
+          class="group flex flex-col bg-white overflow-hidden cursor-pointer text-center transition-all duration-500 hover:bg-gray-200"
+        >
+          <div class="overflow-hidden mb-4">
+            <img
+              src="assets/images/banner_1684217090815b1c816f343d1499c85755f08d565c.jpeg"
+              alt="AMR"
+              class="w-full h-48 md:h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </div>
+          <h3 class="text-[16px] md:text-[18px] font-bold mb-2">
+            Autonomous Mobile Robot (AMR)
+          </h3>
+          <p class="text-gray-600 text-sm md:text-base">
+            AI, Automation and Robotics
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- end Empower  -->
+    <!-- start The Future -->
+    <section class="bg-[#fafafa] pb-[30px] flex-wrap">
+      <h2
+        class="text-2xl md:text-4xl font-bold text-center mb-8 md:mb-12 pt-[30px] mt-12"
+      >
+        The Future of Smart
+      </h2>
+      <div
+        class="flex justify-center items-center gap-8 md:gap-24 flex-wrap px-4"
+      >
+        <div class="cursor-pointer text-center">
+          <img
+            class="w-[80px] h-[80px] md:w-[120px] md:h-[120px] transition-transform duration-500 hover:scale-110"
+            src="assets/images/banner_1702950131edc2f0228a84269a6a00e84756392975.png"
+            alt=""
+          />
+          <h3 class="font-bold text-sm md:text-base">EV Charger</h3>
+        </div>
+        <div class="cursor-pointer text-center">
+          <img
+            class="w-[80px] h-[80px] md:w-[120px] md:h-[120px] transition-transform duration-500 hover:scale-110"
+            src="assets/images/banner_1703069134b295f093e56a580ae63777dbe810ad60.png"
+            alt=""
+          />
+          <h3 class="font-bold text-sm md:text-base">Server</h3>
+        </div>
+        <div class="cursor-pointer text-center">
+          <img
+            class="w-[80px] h-[80px] md:w-[120px] md:h-[120px] transition-transform duration-500 hover:scale-110"
+            src="assets/images/banner_17029501882751b5b40237510e25a49464ccb8ed56.png"
+            alt=""
+          />
+          <h3 class="font-bold text-sm md:text-base">
+            Automotive & <br />
+            Commercial
+          </h3>
+        </div>
+        <div class="cursor-pointer text-center">
+          <img
+            class="w-[80px] h-[80px] md:w-[120px] md:h-[120px] transition-transform duration-500 hover:scale-110"
+            src="assets/images/banner_170295046455aadc98104b0d070dc0122d86bb2e03.png"
+            alt=""
+          />
+          <h3 class="font-bold text-sm md:text-base">AIoT & Industrial</h3>
+        </div>
+        <div class="cursor-pointer text-center">
+          <img
+            class="w-[80px] h-[80px] md:w-[120px] md:h-[120px] transition-transform duration-500 hover:scale-110"
+            src="assets/images/banner_1702950529e8f204d7b16e2d31d981950add8510c0.png"
+            alt=""
+          />
+          <h3 class="font-bold text-sm md:text-base">FUNTORO</h3>
+        </div>
+        <div class="cursor-pointer text-center">
+          <img
+            class="w-[80px] h-[80px] md:w-[120px] md:h-[120px] transition-transform duration-500 hover:scale-110"
+            src="assets/images/banner_170295024628fb9845930a6802a55e0ae375ccf018.png"
+            alt=""
+          />
+          <h3 class="font-bold text-sm md:text-base">
+            Autonomous <br />
+            Mobile Robot
+          </h3>
+        </div>
+        <div class="cursor-pointer text-center">
+          <img
+            class="w-[80px] h-[80px] md:w-[120px] md:h-[120px] transition-transform duration-500 hover:scale-110"
+            src="assets/images/banner_17029503335a47b1dfeda2ebdf6321c0f0f11a74ff.png"
+            alt=""
+          />
+          <h3 class="font-bold text-sm md:text-base">Rugged Tablet</h3>
+        </div>
+      </div>
+    </section>
+    <!-- end The Future -->
+    <!-- start msi container -->
+    <section
+      class="flex justify-center gap-4 md:gap-7 mt-8 md:mt-12 mb-8 md:mb-12 flex-wrap px-4"
+    >
+      <div
+        class="relative w-full sm:w-[655px] h-[180px] md:h-[215px] overflow-hidden cursor-pointer group flex-wrap"
+      >
+        <img
+          class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+          src="assets/images/reward2.webp"
+          alt=""
+        />
+        <div class="absolute inset-0 flex items-end justify-start">
+          <div
+            class="w-full bg-white/40 px-4 md:px-6 py-2 md:py-3 transition-colors duration-300 group-hover:bg-white/20"
+          >
+            <h3
+              class="text-black font-bold text-base md:text-lg transition-colors duration-300 group-hover:text-white"
+            >
+              MSI Reward Program
+            </h3>
+            <p
+              class="text-black text-xs md:text-sm transition-colors duration-300 group-hover:text-white"
+            >
+              Start Earning Point And Get Cool Stuff!
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="relative w-full sm:w-[655px] h-[180px] md:h-[215px] overflow-hidden cursor-pointer group"
+      >
+        <img
+          class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+          src="assets/images/insider.webp"
+          alt=""
+        />
+        <div class="absolute inset-0 flex items-end justify-start">
+          <div
+            class="w-full bg-white/40 px-4 md:px-6 py-2 md:py-3 transition-colors duration-300 group-hover:bg-white/20"
+          >
+            <h3
+              class="text-black font-bold text-base md:text-lg transition-colors duration-300 group-hover:text-white"
+            >
+              MSI Insider
+            </h3>
+            <p
+              class="text-black text-xs md:text-sm transition-colors duration-300 group-hover:text-white"
+            >
+              Wednesdays at 8AM PST/16:00 CET
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end msi container -->
+
+    <!--start footer -->
+    <footer class="bg-[#F2F2F2] text-[#555] py-8 md:py-12 px-4 md:px-6">
+      <div class="max-w-7xl mx-auto">
+        <div
+          class="flex flex-col md:flex-row justify-between items-center border-b border-gray-300 pb-6 md:pb-8 mb-6 md:mb-8 gap-4"
+        >
+          <div class="flex space-x-3 justify-center text-center flex-wrap">
+            <a
+              href="#"
+              class="w-8 h-8 md:w-10 md:h-10 bg-[#808080] cursor-pointer rounded-full flex items-center justify-center text-white text-xl md:text-2xl font-bold"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="#"
+              class="w-8 h-8 md:w-10 md:h-10 bg-[#808080] cursor-pointer rounded-full flex items-center justify-center text-white text-xl md:text-2xl font-bold"
+              ><i class="fab fa-instagram"></i
+            ></a>
+
+            <a
+              href="#"
+              class="w-8 h-8 md:w-10 md:h-10 bg-[#808080] cursor-pointer rounded-full flex items-center justify-center text-white text-xl md:text-2xl font-bold"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a
+              href="#"
+              class="w-8 h-8 md:w-10 md:h-10 bg-[#808080] cursor-pointer rounded-full flex items-center justify-center text-white text-xl md:text-2xl font-bold"
+              ><i class="fab fa-tiktok"></i
+            ></a>
+            <a
+              href="#"
+              class="w-8 h-8 md:w-10 md:h-10 bg-[#808080] cursor-pointer rounded-full flex items-center justify-center text-white text-xl md:text-2xl font-bold"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              href="#"
+              class="w-8 h-8 md:w-10 md:h-10 bg-[#808080] cursor-pointer rounded-full flex items-center justify-center text-white text-xl md:text-2xl font-bold"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+          </div>
+          <div class="text-sm cursor-pointer hover:underline">
+            🌐 Global / English
+          </div>
+        </div>
+
+        <div
+          class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 md:gap-8 mb-8 md:mb-12"
+        >
+          <div>
+            <h4
+              class="font-bold text-[#696969] mb-3 md:mb-4 text-sm md:text-base"
+            >
+              Community
+            </h4>
+            <ul class="space-y-2 md:space-y-3 text-xs md:text-sm">
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                MSI Reward Program
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Member Center
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                MSI Insider
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Social Media
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Forums
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                ESport Teams
+              </li>
+            </ul>
+          </div>
+          <!-- Support -->
+          <div>
+            <h4
+              class="font-bold text-[#696969] mb-3 md:mb-4 text-sm md:text-base"
+            >
+              Support
+            </h4>
+            <ul class="space-y-2 md:space-y-3 text-xs md:text-sm">
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Downloads
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Product Registration
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Warranty Information
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Online Customer Service
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Service Location
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Where To Buy
+              </li>
+            </ul>
+          </div>
+          <!-- Resource -->
+          <div>
+            <h4
+              class="font-bold text-[#696969] mb-3 md:mb-4 text-sm md:text-base"
+            >
+              Resource
+            </h4>
+            <ul class="space-y-2 md:space-y-3 text-xs md:text-sm">
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Press Room
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Awards
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Videos
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                RSS
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Customer Stories
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Blogs
+              </li>
+            </ul>
+          </div>
+          <!-- Company Information -->
+          <div>
+            <h4
+              class="font-bold text-[#696969] mb-3 md:mb-4 text-sm md:text-base"
+            >
+              Company Information
+            </h4>
+            <ul class="space-y-2 md:space-y-3 text-xs md:text-sm">
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                About MSI
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Brand Story
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Innovation DNA
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                CSR
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Investor Information
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Contact Information
+              </li>
+            </ul>
+          </div>
+          <!-- More -->
+          <div>
+            <h4
+              class="font-bold text-[#696969] mb-3 md:mb-4 text-sm md:text-base"
+            >
+              More
+            </h4>
+            <ul class="space-y-2 md:space-y-3 text-xs md:text-sm">
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Artificial Intelligence
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Brochure
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                Wallpaper
+              </li>
+              <li
+                class="hover:underline transition-all duration-300 cursor-pointer"
+              >
+                PSU Calculator
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- بخش کپی‌رایت و لینک‌های پایین -->
+        <div
+          class="flex flex-col md:flex-row justify-between pt-6 md:pt-8 border-t border-gray-300 text-xs text-gray-500 gap-4"
+        >
+          <p>
+            Copyright © 2026 Micro-Star INT'L CO., LTD. All rights reserved.
+          </p>
+          <div class="flex flex-wrap space-x-4 mt-2 md:mt-0">
+            <span
+              class="hover:underline transition-all duration-300 cursor-pointer"
+              >Cookie Policy</span
+            >
+            <span
+              class="hover:underline transition-all duration-300 cursor-pointer"
+              >Privacy Policy</span
+            >
+            <span
+              class="hover:underline transition-all duration-300 cursor-pointer"
+              >Terms of Use</span
+            >
+            <span
+              class="hover:underline transition-all duration-300 cursor-pointer"
+              >Contact Us</span
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- end footer -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
